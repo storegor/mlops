@@ -1,0 +1,56 @@
+name: "rubert_ensemble"
+platform: "ensemble"
+max_batch_size: 64
+
+input [
+  {
+    name: "TEXT_INPUT"
+    data_type: TYPE_STRING
+    dims: [ 1 ]
+  }
+]
+
+output [
+  {
+    name: "PROJECTED_EMBEDDING"
+    data_type: TYPE_FP32
+    dims: [ 32 ]
+  }
+]
+
+ensemble_scheduling {
+  step [
+    {
+      model_name: "tokenizer"
+      model_version: -1
+      input_map {
+        key: "TEXT_INPUT"
+        value: "TEXT_INPUT"
+      }
+      output_map {
+        key: "TOKEN_IDS"
+        value: "TOKEN_IDS"
+      }
+      output_map {
+        key: "ATTENTION_MASK"
+        value: "ATTENTION_MASK"
+      }
+    },
+    {
+      model_name: "rubert_onnx"
+      model_version: -1
+      input_map {
+        key: "TOKEN_IDS"
+        value: "TOKEN_IDS"
+      }
+      input_map {
+        key: "ATTENTION_MASK"
+        value: "ATTENTION_MASK"
+      }
+      output_map {
+        key: "PROJECTED_EMBEDDING"
+        value: "PROJECTED_EMBEDDING"
+      }
+    }
+  ]
+}

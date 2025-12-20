@@ -1,0 +1,1073 @@
+./run_perf_analyzer.sh: line 56: perf_analyzer: command not found
+./run_perf_analyzer.sh: line 56: perf_analyzer: command not found
+./run_perf_analyzer.sh: line 56: perf_analyzer: command not found
+./run_perf_analyzer.sh: line 56: perf_analyzer: command not found
+./run_perf_analyzer.sh: line 56: perf_analyzer: command not found
+Unable to find image 'nvcr.io/nvidia/tritonserver:25.08-py3-sdk' locally
+25.08-py3-sdk: Pulling from nvidia/tritonserver
+e3bd89a9dac5: Already exists
+4f4fb700ef54: Already exists
+4f4fb700ef54: Already exists
+eeeb683c1cb5: Already exists
+4f4fb700ef54: Already exists
+39545a08834d: Already exists
+c142fca6196f: Already exists
+3be3eb3b35b3: Already exists
+bd836ec7e351: Already exists
+a5345aeb8e4e: Already exists
+46375dc076c0: Already exists
+9bfa8b89d134: Already exists
+d987c2ed2244: Already exists
+d624391b3924: Already exists
+9642042e1e0a: Already exists
+81612d3012c4: Already exists
+4f4fb700ef54: Already exists
+4f4fb700ef54: Already exists
+56dce76ae1e7: Already exists
+40cc7a80961c: Already exists
+2136c995be57: Already exists
+4f4fb700ef54: Already exists
+4f4fb700ef54: Already exists
+922cd651df4b: Already exists
+9711c7039cfd: Already exists
+906f021438f6: Already exists
+4f4fb700ef54: Already exists
+8774b7e75efc: Pulling fs layer
+4f4fb700ef54: Pulling fs layer
+602f1056d380: Pulling fs layer
+c9f3a122ab6e: Pulling fs layer
+36f12ed3e2dd: Pulling fs layer
+9bebaf649554: Pulling fs layer
+7164cf7d0b4d: Pulling fs layer
+7fb9f89a6faa: Pulling fs layer
+dda472fe1184: Pulling fs layer
+7fb187924bda: Pulling fs layer
+1784c4a0ce67: Pulling fs layer
+a5cc065b5594: Pulling fs layer
+4c3beae4277a: Pulling fs layer
+0c14fea0a462: Pulling fs layer
+3499eb80d07d: Pulling fs layer
+93359483f333: Pulling fs layer
+74513ec39174: Pulling fs layer
+3e005a8d598f: Pulling fs layer
+670f2c4ebcca: Pulling fs layer
+ed67918dbc4f: Pulling fs layer
+36f12ed3e2dd: Waiting
+9bebaf649554: Waiting
+7164cf7d0b4d: Waiting
+7fb9f89a6faa: Waiting
+dda472fe1184: Waiting
+7fb187924bda: Waiting
+1784c4a0ce67: Waiting
+a5cc065b5594: Waiting
+4c3beae4277a: Waiting
+0c14fea0a462: Waiting
+ed67918dbc4f: Waiting
+3499eb80d07d: Waiting
+93359483f333: Waiting
+74513ec39174: Waiting
+3e005a8d598f: Waiting
+670f2c4ebcca: Waiting
+c9f3a122ab6e: Waiting
+4f4fb700ef54: Verifying Checksum
+4f4fb700ef54: Download complete
+602f1056d380: Verifying Checksum
+602f1056d380: Download complete
+c9f3a122ab6e: Verifying Checksum
+c9f3a122ab6e: Download complete
+8774b7e75efc: Retrying in 5 seconds
+8774b7e75efc: Retrying in 4 seconds
+36f12ed3e2dd: Retrying in 5 seconds
+8774b7e75efc: Retrying in 3 seconds
+36f12ed3e2dd: Retrying in 4 seconds
+9bebaf649554: Retrying in 5 seconds
+8774b7e75efc: Retrying in 2 seconds
+36f12ed3e2dd: Retrying in 3 seconds
+9bebaf649554: Retrying in 4 seconds
+8774b7e75efc: Retrying in 1 second
+36f12ed3e2dd: Retrying in 2 seconds
+9bebaf649554: Retrying in 3 seconds
+36f12ed3e2dd: Retrying in 1 second
+9bebaf649554: Retrying in 2 seconds
+9bebaf649554: Retrying in 1 second
+8774b7e75efc: Retrying in 10 seconds
+8774b7e75efc: Retrying in 9 seconds
+36f12ed3e2dd: Retrying in 10 seconds
+8774b7e75efc: Retrying in 8 seconds
+36f12ed3e2dd: Retrying in 9 seconds
+9bebaf649554: Retrying in 10 seconds
+8774b7e75efc: Retrying in 7 seconds
+36f12ed3e2dd: Retrying in 8 seconds
+9bebaf649554: Retrying in 9 seconds
+8774b7e75efc: Retrying in 6 seconds
+36f12ed3e2dd: Retrying in 7 seconds
+9bebaf649554: Retrying in 8 seconds
+8774b7e75efc: Retrying in 5 seconds
+36f12ed3e2dd: Retrying in 6 seconds
+9bebaf649554: Retrying in 7 seconds
+8774b7e75efc: Retrying in 4 seconds
+36f12ed3e2dd: Retrying in 5 seconds
+9bebaf649554: Retrying in 6 seconds
+8774b7e75efc: Retrying in 3 seconds
+36f12ed3e2dd: Retrying in 4 seconds
+9bebaf649554: Retrying in 5 seconds
+8774b7e75efc: Retrying in 2 seconds
+36f12ed3e2dd: Retrying in 3 seconds
+9bebaf649554: Retrying in 4 seconds
+8774b7e75efc: Retrying in 1 second
+36f12ed3e2dd: Retrying in 2 seconds
+9bebaf649554: Retrying in 3 seconds
+36f12ed3e2dd: Retrying in 1 second
+9bebaf649554: Retrying in 2 seconds
+9bebaf649554: Retrying in 1 second
+9bebaf649554: Download complete
+7164cf7d0b4d: Verifying Checksum
+7164cf7d0b4d: Download complete
+8774b7e75efc: Retrying in 15 seconds
+8774b7e75efc: Retrying in 14 seconds
+36f12ed3e2dd: Retrying in 15 seconds
+8774b7e75efc: Retrying in 13 seconds
+36f12ed3e2dd: Retrying in 14 seconds
+8774b7e75efc: Retrying in 12 seconds
+36f12ed3e2dd: Retrying in 13 seconds
+8774b7e75efc: Retrying in 11 seconds
+36f12ed3e2dd: Retrying in 12 seconds
+8774b7e75efc: Retrying in 10 seconds
+36f12ed3e2dd: Retrying in 11 seconds
+8774b7e75efc: Retrying in 9 seconds
+36f12ed3e2dd: Retrying in 10 seconds
+8774b7e75efc: Retrying in 8 seconds
+36f12ed3e2dd: Retrying in 9 seconds
+8774b7e75efc: Retrying in 7 seconds
+36f12ed3e2dd: Retrying in 8 seconds
+8774b7e75efc: Retrying in 6 seconds
+36f12ed3e2dd: Retrying in 7 seconds
+8774b7e75efc: Retrying in 5 seconds
+36f12ed3e2dd: Retrying in 6 seconds
+8774b7e75efc: Retrying in 4 seconds
+36f12ed3e2dd: Retrying in 5 seconds
+8774b7e75efc: Retrying in 3 seconds
+36f12ed3e2dd: Retrying in 4 seconds
+8774b7e75efc: Retrying in 2 seconds
+36f12ed3e2dd: Retrying in 3 seconds
+7fb9f89a6faa: Retrying in 5 seconds
+8774b7e75efc: Retrying in 1 second
+36f12ed3e2dd: Retrying in 2 seconds
+7fb9f89a6faa: Retrying in 4 seconds
+36f12ed3e2dd: Retrying in 1 second
+7fb9f89a6faa: Retrying in 3 seconds
+7fb9f89a6faa: Retrying in 2 seconds
+7fb9f89a6faa: Retrying in 1 second
+36f12ed3e2dd: Verifying Checksum
+36f12ed3e2dd: Download complete
+dda472fe1184: Verifying Checksum
+dda472fe1184: Download complete
+7fb187924bda: Verifying Checksum
+7fb187924bda: Download complete
+1784c4a0ce67: Verifying Checksum
+1784c4a0ce67: Download complete
+a5cc065b5594: Download complete
+4c3beae4277a: Download complete
+8774b7e75efc: Retrying in 20 seconds
+8774b7e75efc: Retrying in 19 seconds
+8774b7e75efc: Retrying in 18 seconds
+8774b7e75efc: Retrying in 17 seconds
+7fb9f89a6faa: Retrying in 10 seconds
+8774b7e75efc: Retrying in 16 seconds
+7fb9f89a6faa: Retrying in 9 seconds
+8774b7e75efc: Retrying in 15 seconds
+7fb9f89a6faa: Retrying in 8 seconds
+8774b7e75efc: Retrying in 14 seconds
+7fb9f89a6faa: Retrying in 7 seconds
+8774b7e75efc: Retrying in 13 seconds
+7fb9f89a6faa: Retrying in 6 seconds
+8774b7e75efc: Retrying in 12 seconds
+7fb9f89a6faa: Retrying in 5 seconds
+8774b7e75efc: Retrying in 11 seconds
+7fb9f89a6faa: Retrying in 4 seconds
+8774b7e75efc: Retrying in 10 seconds
+0c14fea0a462: Retrying in 5 seconds
+7fb9f89a6faa: Retrying in 3 seconds
+8774b7e75efc: Retrying in 9 seconds
+0c14fea0a462: Retrying in 4 seconds
+7fb9f89a6faa: Retrying in 2 seconds
+8774b7e75efc: Retrying in 8 seconds
+0c14fea0a462: Retrying in 3 seconds
+7fb9f89a6faa: Retrying in 1 second
+8774b7e75efc: Retrying in 7 seconds
+0c14fea0a462: Retrying in 2 seconds
+8774b7e75efc: Retrying in 6 seconds
+0c14fea0a462: Retrying in 1 second
+8774b7e75efc: Retrying in 5 seconds
+8774b7e75efc: Retrying in 4 seconds
+8774b7e75efc: Retrying in 3 seconds
+8774b7e75efc: Retrying in 2 seconds
+8774b7e75efc: Retrying in 1 second
+7fb9f89a6faa: Verifying Checksum
+7fb9f89a6faa: Download complete
+8774b7e75efc: Retrying in 25 seconds
+8774b7e75efc: Retrying in 24 seconds
+8774b7e75efc: Retrying in 23 seconds
+8774b7e75efc: Retrying in 22 seconds
+8774b7e75efc: Retrying in 21 seconds
+8774b7e75efc: Retrying in 20 seconds
+8774b7e75efc: Retrying in 19 seconds
+8774b7e75efc: Retrying in 18 seconds
+8774b7e75efc: Retrying in 17 seconds
+8774b7e75efc: Retrying in 16 seconds
+8774b7e75efc: Retrying in 15 seconds
+8774b7e75efc: Retrying in 14 seconds
+8774b7e75efc: Retrying in 13 seconds
+8774b7e75efc: Retrying in 12 seconds
+8774b7e75efc: Retrying in 11 seconds
+8774b7e75efc: Retrying in 10 seconds
+8774b7e75efc: Retrying in 9 seconds
+8774b7e75efc: Retrying in 8 seconds
+8774b7e75efc: Retrying in 7 seconds
+8774b7e75efc: Retrying in 6 seconds
+8774b7e75efc: Retrying in 5 seconds
+8774b7e75efc: Retrying in 4 seconds
+8774b7e75efc: Retrying in 3 seconds
+8774b7e75efc: Retrying in 2 seconds
+8774b7e75efc: Retrying in 1 second
+8774b7e75efc: Verifying Checksum
+8774b7e75efc: Download complete
+8774b7e75efc: Pull complete
+4f4fb700ef54: Pull complete
+602f1056d380: Pull complete
+c9f3a122ab6e: Pull complete
+36f12ed3e2dd: Pull complete
+9bebaf649554: Pull complete
+7164cf7d0b4d: Pull complete
+7fb9f89a6faa: Pull complete
+dda472fe1184: Pull complete
+7fb187924bda: Pull complete
+1784c4a0ce67: Pull complete
+a5cc065b5594: Pull complete
+4c3beae4277a: Pull complete
+0c14fea0a462: Retrying in 10 seconds
+0c14fea0a462: Retrying in 9 seconds
+0c14fea0a462: Retrying in 8 seconds
+0c14fea0a462: Retrying in 7 seconds
+0c14fea0a462: Retrying in 6 seconds
+0c14fea0a462: Retrying in 5 seconds
+3499eb80d07d: Retrying in 5 seconds
+0c14fea0a462: Retrying in 4 seconds
+3499eb80d07d: Retrying in 4 seconds
+0c14fea0a462: Retrying in 3 seconds
+3499eb80d07d: Retrying in 3 seconds
+0c14fea0a462: Retrying in 2 seconds
+3499eb80d07d: Retrying in 2 seconds
+0c14fea0a462: Retrying in 1 second
+3499eb80d07d: Retrying in 1 second
+93359483f333: Retrying in 5 seconds
+93359483f333: Retrying in 4 seconds
+93359483f333: Retrying in 3 seconds
+93359483f333: Retrying in 2 seconds
+93359483f333: Retrying in 1 second
+0c14fea0a462: Retrying in 15 seconds
+3499eb80d07d: Retrying in 10 seconds
+0c14fea0a462: Retrying in 14 seconds
+3499eb80d07d: Retrying in 9 seconds
+0c14fea0a462: Retrying in 13 seconds
+3499eb80d07d: Retrying in 8 seconds
+0c14fea0a462: Retrying in 12 seconds
+3499eb80d07d: Retrying in 7 seconds
+0c14fea0a462: Retrying in 11 seconds
+3499eb80d07d: Retrying in 6 seconds
+0c14fea0a462: Retrying in 10 seconds
+3499eb80d07d: Retrying in 5 seconds
+0c14fea0a462: Retrying in 9 seconds
+3499eb80d07d: Retrying in 4 seconds
+0c14fea0a462: Retrying in 8 seconds
+3499eb80d07d: Retrying in 3 seconds
+0c14fea0a462: Retrying in 7 seconds
+3499eb80d07d: Retrying in 2 seconds
+0c14fea0a462: Retrying in 6 seconds
+3499eb80d07d: Retrying in 1 second
+0c14fea0a462: Retrying in 5 seconds
+0c14fea0a462: Retrying in 4 seconds
+0c14fea0a462: Retrying in 3 seconds
+0c14fea0a462: Retrying in 2 seconds
+0c14fea0a462: Retrying in 1 second
+0c14fea0a462: Verifying Checksum
+0c14fea0a462: Download complete
+0c14fea0a462: Pull complete
+3499eb80d07d: Download complete
+3e005a8d598f: Verifying Checksum
+3e005a8d598f: Download complete
+670f2c4ebcca: Verifying Checksum
+670f2c4ebcca: Download complete
+ed67918dbc4f: Verifying Checksum
+ed67918dbc4f: Download complete
+3499eb80d07d: Pull complete
+93359483f333: Retrying in 10 seconds
+93359483f333: Retrying in 9 seconds
+93359483f333: Retrying in 8 seconds
+93359483f333: Retrying in 7 seconds
+93359483f333: Retrying in 6 seconds
+93359483f333: Retrying in 5 seconds
+93359483f333: Retrying in 4 seconds
+93359483f333: Retrying in 3 seconds
+93359483f333: Retrying in 2 seconds
+93359483f333: Retrying in 1 second
+74513ec39174: Retrying in 5 seconds
+74513ec39174: Retrying in 4 seconds
+74513ec39174: Retrying in 3 seconds
+74513ec39174: Retrying in 2 seconds
+74513ec39174: Retrying in 1 second
+93359483f333: Retrying in 15 seconds
+93359483f333: Retrying in 14 seconds
+93359483f333: Retrying in 13 seconds
+93359483f333: Retrying in 12 seconds
+93359483f333: Retrying in 11 seconds
+93359483f333: Retrying in 10 seconds
+93359483f333: Retrying in 9 seconds
+93359483f333: Retrying in 8 seconds
+93359483f333: Retrying in 7 seconds
+93359483f333: Retrying in 6 seconds
+93359483f333: Retrying in 5 seconds
+93359483f333: Retrying in 4 seconds
+93359483f333: Retrying in 3 seconds
+93359483f333: Retrying in 2 seconds
+93359483f333: Retrying in 1 second
+93359483f333: Retrying in 20 seconds
+93359483f333: Retrying in 19 seconds
+93359483f333: Retrying in 18 seconds
+93359483f333: Retrying in 17 seconds
+93359483f333: Retrying in 16 seconds
+93359483f333: Retrying in 15 seconds
+93359483f333: Retrying in 14 seconds
+93359483f333: Retrying in 13 seconds
+93359483f333: Retrying in 12 seconds
+93359483f333: Retrying in 11 seconds
+93359483f333: Retrying in 10 seconds
+93359483f333: Retrying in 9 seconds
+93359483f333: Retrying in 8 seconds
+93359483f333: Retrying in 7 seconds
+93359483f333: Retrying in 6 seconds
+93359483f333: Retrying in 5 seconds
+93359483f333: Retrying in 4 seconds
+93359483f333: Retrying in 3 seconds
+93359483f333: Retrying in 2 seconds
+93359483f333: Retrying in 1 second
+93359483f333: Verifying Checksum
+93359483f333: Download complete
+93359483f333: Pull complete
+74513ec39174: Retrying in 10 seconds
+74513ec39174: Retrying in 9 seconds
+74513ec39174: Retrying in 8 seconds
+74513ec39174: Retrying in 7 seconds
+74513ec39174: Retrying in 6 seconds
+74513ec39174: Retrying in 5 seconds
+74513ec39174: Retrying in 4 seconds
+74513ec39174: Retrying in 3 seconds
+74513ec39174: Retrying in 2 seconds
+74513ec39174: Retrying in 1 second
+74513ec39174: Retrying in 15 seconds
+74513ec39174: Retrying in 14 seconds
+74513ec39174: Retrying in 13 seconds
+74513ec39174: Retrying in 12 seconds
+74513ec39174: Retrying in 11 seconds
+74513ec39174: Retrying in 10 seconds
+74513ec39174: Retrying in 9 seconds
+74513ec39174: Retrying in 8 seconds
+74513ec39174: Retrying in 7 seconds
+74513ec39174: Retrying in 6 seconds
+74513ec39174: Retrying in 5 seconds
+74513ec39174: Retrying in 4 seconds
+74513ec39174: Retrying in 3 seconds
+74513ec39174: Retrying in 2 seconds
+74513ec39174: Retrying in 1 second
+74513ec39174: Verifying Checksum
+74513ec39174: Download complete
+74513ec39174: Pull complete
+3e005a8d598f: Pull complete
+670f2c4ebcca: Pull complete
+ed67918dbc4f: Pull complete
+Digest: sha256:e8a86e48236cc55498287f021fe1e73cfe10a648a8736eb69831f5162becfb9d
+Status: Downloaded newer image for nvcr.io/nvidia/tritonserver:25.08-py3-sdk
+
+=================================
+== Triton Inference Server SDK ==
+=================================
+
+NVIDIA Release 25.08 (build 202022645)
+
+Copyright (c) 2018-2025, NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+ Successfully read data for 1 stream/streams with 1 step/steps.
+*** Measurement Settings ***
+  Batch size: 1
+  Service Kind: TRITON
+  Using "time_windows" mode for stabilization
+  Stabilizing using p95latency and throughput
+  Measurement window: 5000 msec
+  Using synchronous calls for inference
+
+Request concurrency: 1
+Failed to obtain stable measurement within 10 measurement windows for concurrency 1. Please try to increase the --measurement-interval.
+Failed to obtain stable measurement.
+
+
+=================================
+== Triton Inference Server SDK ==
+=================================
+
+NVIDIA Release 25.08 (build 202022645)
+
+Copyright (c) 2018-2025, NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+ Successfully read data for 1 stream/streams with 1 step/steps.
+*** Measurement Settings ***
+  Batch size: 1
+  Service Kind: TRITON
+  Using "time_windows" mode for stabilization
+  Stabilizing using p95latency and throughput
+  Measurement window: 5000 msec
+  Using synchronous calls for inference
+
+Request concurrency: 4
+Failed to obtain stable measurement within 10 measurement windows for concurrency 4. Please try to increase the --measurement-interval.
+Failed to obtain stable measurement.
+
+
+=================================
+== Triton Inference Server SDK ==
+=================================
+
+NVIDIA Release 25.08 (build 202022645)
+
+Copyright (c) 2018-2025, NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+ Successfully read data for 1 stream/streams with 1 step/steps.
+*** Measurement Settings ***
+  Batch size: 1
+  Service Kind: TRITON
+  Using "time_windows" mode for stabilization
+  Stabilizing using p95latency and throughput
+  Measurement window: 5000 msec
+  Using synchronous calls for inference
+
+Request concurrency: 8
+
+=================================
+== Triton Inference Server SDK ==
+=================================
+
+NVIDIA Release 25.08 (build 202022645)
+
+Copyright (c) 2018-2025, NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+ Successfully read data for 1 stream/streams with 1 step/steps.
+*** Measurement Settings ***
+  Batch size: 1
+  Service Kind: TRITON
+  Using "time_windows" mode for stabilization
+  Stabilizing using p95latency and throughput
+  Measurement window: 10000 msec
+  Using synchronous calls for inference
+
+Request concurrency: 1
+Failed to obtain stable measurement within 10 measurement windows for concurrency 1. Please try to increase the --measurement-interval.
+Failed to obtain stable measurement.
+
+
+=================================
+== Triton Inference Server SDK ==
+=================================
+
+NVIDIA Release 25.08 (build 202022645)
+
+Copyright (c) 2018-2025, NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+ Successfully read data for 1 stream/streams with 1 step/steps.
+*** Measurement Settings ***
+  Batch size: 1
+  Service Kind: TRITON
+  Using "time_windows" mode for stabilization
+  Stabilizing using p95latency and throughput
+  Measurement window: 10000 msec
+  Using synchronous calls for inference
+
+Request concurrency: 4
+  Client: 
+    Request count: 2298
+    Throughput: 63.8184 infer/sec
+    p50 latency: 58874 usec
+    p90 latency: 71552 usec
+    p95 latency: 92393 usec
+    p99 latency: 132356 usec
+    Avg HTTP time: 62741 usec (send/recv 32 usec + response wait 62709 usec)
+  Server: 
+    Inference count: 2298
+    Execution count: 603
+    Successful request count: 2298
+    Avg request latency: 62904 usec (overhead 658 usec + queue 1964 usec + compute input 28 usec + compute infer 60227 usec + compute output 27 usec)
+Inferences/Second vs. Client p95 Batch Latency
+Concurrency: 4, throughput: 63.8184 infer/sec, latency 92393 usec
+
+=================================
+== Triton Inference Server SDK ==
+=================================
+
+NVIDIA Release 25.08 (build 202022645)
+
+Copyright (c) 2018-2025, NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+ Successfully read data for 1 stream/streams with 1 step/steps.
+*** Measurement Settings ***
+  Batch size: 1
+  Service Kind: TRITON
+  Using "time_windows" mode for stabilization
+  Stabilizing using p95latency and throughput
+  Measurement window: 10000 msec
+  Using synchronous calls for inference
+
+Request concurrency: 8
+  Client: 
+    Request count: 2319
+    Throughput: 64.4043 infer/sec
+    p50 latency: 114991 usec
+    p90 latency: 166921 usec
+    p95 latency: 189468 usec
+    p99 latency: 248017 usec
+    Avg HTTP time: 123804 usec (send/recv 38 usec + response wait 123766 usec)
+  Server: 
+    Inference count: 2319
+    Execution count: 316
+    Successful request count: 2319
+    Avg request latency: 123928 usec (overhead 1002 usec + queue 6716 usec + compute input 34 usec + compute infer 116142 usec + compute output 34 usec)
+Inferences/Second vs. Client p95 Batch Latency
+Concurrency: 8, throughput: 64.4043 infer/sec, latency 189468 usec
+
+=================================
+== Triton Inference Server SDK ==
+=================================
+
+NVIDIA Release 25.08 (build 202022645)
+
+Copyright (c) 2018-2025, NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+ Successfully read data for 1 stream/streams with 1 step/steps.
+*** Measurement Settings ***
+  Batch size: 1
+  Service Kind: TRITON
+  Using "time_windows" mode for stabilization
+  Stabilizing using p95latency and throughput
+  Measurement window: 10000 msec
+  Using synchronous calls for inference
+
+Request concurrency: 16
+Failed to obtain stable measurement within 10 measurement windows for concurrency 16. Please try to increase the --measurement-interval.
+Failed to obtain stable measurement.
+
+
+=================================
+== Triton Inference Server SDK ==
+=================================
+
+NVIDIA Release 25.08 (build 202022645)
+
+Copyright (c) 2018-2025, NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+ Successfully read data for 1 stream/streams with 1 step/steps.
+*** Measurement Settings ***
+  Batch size: 1
+  Service Kind: TRITON
+  Using "time_windows" mode for stabilization
+  Stabilizing using p95latency and throughput
+  Measurement window: 10000 msec
+  Using synchronous calls for inference
+
+Request concurrency: 32
+
+=================================
+== Triton Inference Server SDK ==
+=================================
+
+NVIDIA Release 25.08 (build 202022645)
+
+Copyright (c) 2018-2025, NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+ Successfully read data for 1 stream/streams with 1 step/steps.
+*** Measurement Settings ***
+  Batch size: 1
+  Service Kind: TRITON
+  Using "count_windows" mode for stabilization
+  Stabilizing using p95latency and throughput
+  Minimum number of samples in each window: 50
+  Using synchronous calls for inference
+
+Request concurrency: 1
+Failed to obtain stable measurement within 10 measurement windows for concurrency 1. Please try to increase the --measurement-request-count.
+Failed to obtain stable measurement.
+
+
+=================================
+== Triton Inference Server SDK ==
+=================================
+
+NVIDIA Release 25.08 (build 202022645)
+
+Copyright (c) 2018-2025, NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+ Successfully read data for 1 stream/streams with 1 step/steps.
+*** Measurement Settings ***
+  Batch size: 1
+  Service Kind: TRITON
+  Using "count_windows" mode for stabilization
+  Stabilizing using p95latency and throughput
+  Minimum number of samples in each window: 50
+  Using synchronous calls for inference
+
+Request concurrency: 4
+Failed to obtain stable measurement within 10 measurement windows for concurrency 4. Please try to increase the --measurement-request-count.
+Failed to obtain stable measurement.
+
+
+=================================
+== Triton Inference Server SDK ==
+=================================
+
+NVIDIA Release 25.08 (build 202022645)
+
+Copyright (c) 2018-2025, NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+ Successfully read data for 1 stream/streams with 1 step/steps.
+*** Measurement Settings ***
+  Batch size: 1
+  Service Kind: TRITON
+  Using "count_windows" mode for stabilization
+  Stabilizing using p95latency and throughput
+  Minimum number of samples in each window: 50
+  Using synchronous calls for inference
+
+Request concurrency: 8
+  Client: 
+    Request count: 189
+    Throughput: 62.7639 infer/sec
+    p50 latency: 113915 usec
+    p90 latency: 177902 usec
+    p95 latency: 186842 usec
+    p99 latency: 219888 usec
+    Avg HTTP time: 125614 usec (send/recv 199 usec + response wait 125415 usec)
+  Server: 
+    Inference count: 189
+    Execution count: 30
+    Successful request count: 189
+    Avg request latency: 125614 usec (overhead 820 usec + queue 18993 usec + compute input 32 usec + compute infer 105736 usec + compute output 32 usec)
+Inferences/Second vs. Client p95 Batch Latency
+Concurrency: 8, throughput: 62.7639 infer/sec, latency 186842 usec
+
+=================================
+== Triton Inference Server SDK ==
+=================================
+
+NVIDIA Release 25.08 (build 202022645)
+
+Copyright (c) 2018-2025, NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+ Successfully read data for 1 stream/streams with 1 step/steps.
+*** Measurement Settings ***
+  Batch size: 1
+  Service Kind: TRITON
+  Using "count_windows" mode for stabilization
+  Stabilizing using p95latency and throughput
+  Minimum number of samples in each window: 50
+  Using synchronous calls for inference
+
+Request concurrency: 16
+Failed to obtain stable measurement within 10 measurement windows for concurrency 16. Please try to increase the --measurement-request-count.
+Failed to obtain stable measurement.
+
+
+=================================
+== Triton Inference Server SDK ==
+=================================
+
+NVIDIA Release 25.08 (build 202022645)
+
+Copyright (c) 2018-2025, NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+ Successfully read data for 1 stream/streams with 1 step/steps.
+*** Measurement Settings ***
+  Batch size: 1
+  Service Kind: TRITON
+  Using "count_windows" mode for stabilization
+  Stabilizing using p95latency and throughput
+  Minimum number of samples in each window: 50
+  Using synchronous calls for inference
+
+Request concurrency: 32
+Failed to obtain stable measurement within 10 measurement windows for concurrency 32. Please try to increase the --measurement-request-count.
+Failed to obtain stable measurement.
+
+
+=================================
+== Triton Inference Server SDK ==
+=================================
+
+NVIDIA Release 25.08 (build 202022645)
+
+Copyright (c) 2018-2025, NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+ Successfully read data for 1 stream/streams with 1 step/steps.
+*** Measurement Settings ***
+  Batch size: 1
+  Service Kind: TRITON
+  Using "count_windows" mode for stabilization
+  Stabilizing using p95latency and throughput
+  Minimum number of samples in each window: 50
+  Using synchronous calls for inference
+
+Request concurrency: 1
+  Client: 
+    Request count: 172
+    Throughput: 57.2903 infer/sec
+    p50 latency: 16147 usec
+    p90 latency: 18130 usec
+    p95 latency: 19714 usec
+    p99 latency: 43944 usec
+    Avg HTTP time: 17410 usec (send/recv 53 usec + response wait 17357 usec)
+  Server: 
+    Inference count: 172
+    Execution count: 172
+    Successful request count: 172
+    Avg request latency: 17203 usec (overhead 125 usec + queue 255 usec + compute input 16 usec + compute infer 16786 usec + compute output 20 usec)
+Inferences/Second vs. Client p95 Batch Latency
+Concurrency: 1, throughput: 57.2903 infer/sec, latency 19714 usec
+
+=================================
+== Triton Inference Server SDK ==
+=================================
+
+NVIDIA Release 25.08 (build 202022645)
+
+Copyright (c) 2018-2025, NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+ Successfully read data for 1 stream/streams with 1 step/steps.
+*** Measurement Settings ***
+  Batch size: 1
+  Service Kind: TRITON
+  Using "count_windows" mode for stabilization
+  Stabilizing using p95latency and throughput
+  Minimum number of samples in each window: 50
+  Using synchronous calls for inference
+
+Request concurrency: 4
+  Client: 
+    Request count: 194
+    Throughput: 64.6075 infer/sec
+    p50 latency: 58255 usec
+    p90 latency: 92262 usec
+    p95 latency: 103306 usec
+    p99 latency: 109003 usec
+    Avg HTTP time: 61570 usec (send/recv 113 usec + response wait 61457 usec)
+  Server: 
+    Inference count: 194
+    Execution count: 62
+    Successful request count: 194
+    Avg request latency: 61520 usec (overhead 479 usec + queue 9694 usec + compute input 28 usec + compute infer 51291 usec + compute output 27 usec)
+Inferences/Second vs. Client p95 Batch Latency
+Concurrency: 4, throughput: 64.6075 infer/sec, latency 103306 usec
+
+=================================
+== Triton Inference Server SDK ==
+=================================
+
+NVIDIA Release 25.08 (build 202022645)
+
+Copyright (c) 2018-2025, NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+ Successfully read data for 1 stream/streams with 1 step/steps.
+*** Measurement Settings ***
+  Batch size: 1
+  Service Kind: TRITON
+  Using "count_windows" mode for stabilization
+  Stabilizing using p95latency and throughput
+  Minimum number of samples in each window: 50
+  Using synchronous calls for inference
+
+Request concurrency: 8
+  Client: 
+    Request count: 188
+    Throughput: 62.367 infer/sec
+    p50 latency: 114178 usec
+    p90 latency: 171693 usec
+    p95 latency: 189961 usec
+    p99 latency: 212288 usec
+    Avg HTTP time: 123624 usec (send/recv 346 usec + response wait 123278 usec)
+  Server: 
+    Inference count: 188
+    Execution count: 28
+    Successful request count: 188
+    Avg request latency: 123379 usec (overhead 647 usec + queue 11365 usec + compute input 30 usec + compute infer 111305 usec + compute output 30 usec)
+Inferences/Second vs. Client p95 Batch Latency
+Concurrency: 8, throughput: 62.367 infer/sec, latency 189961 usec
+
+=================================
+== Triton Inference Server SDK ==
+=================================
+
+NVIDIA Release 25.08 (build 202022645)
+
+Copyright (c) 2018-2025, NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+ Successfully read data for 1 stream/streams with 1 step/steps.
+*** Measurement Settings ***
+  Batch size: 1
+  Service Kind: TRITON
+  Using "count_windows" mode for stabilization
+  Stabilizing using p95latency and throughput
+  Minimum number of samples in each window: 50
+  Using synchronous calls for inference
+
+Request concurrency: 16
+  Client: 
+    Request count: 190
+    Throughput: 62.7055 infer/sec
+    p50 latency: 236358 usec
+    p90 latency: 354948 usec
+    p95 latency: 399419 usec
+    p99 latency: 462878 usec
+    Avg HTTP time: 241977 usec (send/recv 995 usec + response wait 240982 usec)
+  Server: 
+    Inference count: 190
+    Execution count: 18
+    Successful request count: 190
+    Avg request latency: 240587 usec (overhead 981 usec + queue 48956 usec + compute input 47 usec + compute infer 190566 usec + compute output 36 usec)
+Inferences/Second vs. Client p95 Batch Latency
+Concurrency: 16, throughput: 62.7055 infer/sec, latency 399419 usec
+
+=================================
+== Triton Inference Server SDK ==
+=================================
+
+NVIDIA Release 25.08 (build 202022645)
+
+Copyright (c) 2018-2025, NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+ Successfully read data for 1 stream/streams with 1 step/steps.
+*** Measurement Settings ***
+  Batch size: 1
+  Service Kind: TRITON
+  Using "count_windows" mode for stabilization
+  Stabilizing using p95latency and throughput
+  Minimum number of samples in each window: 50
+  Using synchronous calls for inference
+
+Request concurrency: 32
+  Client: 
+    Request count: 255
+    Throughput: 62.7956 infer/sec
+    p50 latency: 454727 usec
+    p90 latency: 747901 usec
+    p95 latency: 749319 usec
+    p99 latency: 917226 usec
+    Avg HTTP time: 479709 usec (send/recv 1635 usec + response wait 478074 usec)
+  Server: 
+    Inference count: 255
+    Execution count: 12
+    Successful request count: 255
+    Avg request latency: 474614 usec (overhead 2026 usec + queue 105000 usec + compute input 53 usec + compute infer 367481 usec + compute output 53 usec)
+Inferences/Second vs. Client p95 Batch Latency
+Concurrency: 32, throughput: 62.7956 infer/sec, latency 749319 usec

@@ -1,0 +1,207 @@
+{
+  "flops_analysis": [
+    {
+      "batch_size": 4,
+      "total_flops": 1178062080.0,
+      "flops_per_sample": 294515520.0,
+      "parameters": 2409848.0
+    },
+    {
+      "batch_size": 32,
+      "total_flops": 9424496640.0,
+      "flops_per_sample": 294515520.0,
+      "parameters": 2409848.0
+    },
+    {
+      "batch_size": 128,
+      "total_flops": 37697986560.0,
+      "flops_per_sample": 294515520.0,
+      "parameters": 2409848.0
+    },
+    {
+      "batch_size": 512,
+      "total_flops": 150791946240.0,
+      "flops_per_sample": 294515520.0,
+      "parameters": 2409848.0
+    }
+  ],
+  "transformer_block_analysis": [
+    {
+      "batch_size": 4,
+      "block": {
+        "layer_type": "TransformerBlock",
+        "batch_size": 4,
+        "seq_length": 128,
+        "total_flops": 868564992,
+        "total_memory_bytes": 14458368,
+        "arithmetic_intensity": 60.07351535111017,
+        "attention": {
+          "layer_type": "MultiHeadAttention",
+          "hidden_size": 312,
+          "num_heads": 12,
+          "head_dim": 26,
+          "batch_size": 4,
+          "seq_length": 128,
+          "flops": 480509952,
+          "memory_bytes": 7898112,
+          "arithmetic_intensity": 60.83858420847919
+        },
+        "ffn": {
+          "layer_type": "FeedForward",
+          "hidden_size": 312,
+          "intermediate_size": 600,
+          "batch_size": 4,
+          "seq_length": 128,
+          "flops": 386457600,
+          "memory_bytes": 4004352,
+          "arithmetic_intensity": 96.50939777522056
+        },
+        "layernorm_flops": 1597440
+      },
+      "a10_analysis": {
+        "gpu": "NVIDIA A10",
+        "fp32_tflops": 31.2,
+        "memory_bandwidth_gbs": 600,
+        "ridge_point_flops_per_byte": 52.0,
+        "layer_arithmetic_intensity": 60.07351535111017,
+        "is_compute_bound": true,
+        "bottleneck": "Compute-bound",
+        "theoretical_performance_tflops": 31.2,
+        "compute_efficiency_percent": 100.0
+      }
+    },
+    {
+      "batch_size": 32,
+      "block": {
+        "layer_type": "TransformerBlock",
+        "batch_size": 32,
+        "seq_length": 128,
+        "total_flops": 6948519936,
+        "total_memory_bytes": 94281216,
+        "arithmetic_intensity": 73.6999397207605,
+        "attention": {
+          "layer_type": "MultiHeadAttention",
+          "hidden_size": 312,
+          "num_heads": 12,
+          "head_dim": 26,
+          "batch_size": 32,
+          "seq_length": 128,
+          "flops": 3844079616,
+          "memory_bytes": 52282368,
+          "arithmetic_intensity": 73.52535401609966
+        },
+        "ffn": {
+          "layer_type": "FeedForward",
+          "hidden_size": 312,
+          "intermediate_size": 600,
+          "batch_size": 32,
+          "seq_length": 128,
+          "flops": 3091660800,
+          "memory_bytes": 21551616,
+          "arithmetic_intensity": 143.4537809136911
+        },
+        "layernorm_flops": 12779520
+      },
+      "a10_analysis": {
+        "gpu": "NVIDIA A10",
+        "fp32_tflops": 31.2,
+        "memory_bandwidth_gbs": 600,
+        "ridge_point_flops_per_byte": 52.0,
+        "layer_arithmetic_intensity": 73.6999397207605,
+        "is_compute_bound": true,
+        "bottleneck": "Compute-bound",
+        "theoretical_performance_tflops": 31.2,
+        "compute_efficiency_percent": 100.0
+      }
+    },
+    {
+      "batch_size": 128,
+      "block": {
+        "layer_type": "TransformerBlock",
+        "batch_size": 128,
+        "seq_length": 128,
+        "total_flops": 27794079744,
+        "total_memory_bytes": 367959552,
+        "arithmetic_intensity": 75.53569296660085,
+        "attention": {
+          "layer_type": "MultiHeadAttention",
+          "hidden_size": 312,
+          "num_heads": 12,
+          "head_dim": 26,
+          "batch_size": 128,
+          "seq_length": 128,
+          "flops": 15376318464,
+          "memory_bytes": 204456960,
+          "arithmetic_intensity": 75.20564946285027
+        },
+        "ffn": {
+          "layer_type": "FeedForward",
+          "hidden_size": 312,
+          "intermediate_size": 600,
+          "batch_size": 128,
+          "seq_length": 128,
+          "flops": 12366643200,
+          "memory_bytes": 81713664,
+          "arithmetic_intensity": 151.3411906238839
+        },
+        "layernorm_flops": 51118080
+      },
+      "a10_analysis": {
+        "gpu": "NVIDIA A10",
+        "fp32_tflops": 31.2,
+        "memory_bandwidth_gbs": 600,
+        "ridge_point_flops_per_byte": 52.0,
+        "layer_arithmetic_intensity": 75.53569296660085,
+        "is_compute_bound": true,
+        "bottleneck": "Compute-bound",
+        "theoretical_performance_tflops": 31.2,
+        "compute_efficiency_percent": 100.0
+      }
+    },
+    {
+      "batch_size": 512,
+      "block": {
+        "layer_type": "TransformerBlock",
+        "batch_size": 512,
+        "seq_length": 128,
+        "total_flops": 111176318976,
+        "total_memory_bytes": 1462672896,
+        "arithmetic_intensity": 76.00901013482648,
+        "attention": {
+          "layer_type": "MultiHeadAttention",
+          "hidden_size": 312,
+          "num_heads": 12,
+          "head_dim": 26,
+          "batch_size": 512,
+          "seq_length": 128,
+          "flops": 61505273856,
+          "memory_bytes": 813155328,
+          "arithmetic_intensity": 75.63779236037915
+        },
+        "ffn": {
+          "layer_type": "FeedForward",
+          "hidden_size": 312,
+          "intermediate_size": 600,
+          "batch_size": 512,
+          "seq_length": 128,
+          "flops": 49466572800,
+          "memory_bytes": 322361856,
+          "arithmetic_intensity": 153.45045289725593
+        },
+        "layernorm_flops": 204472320
+      },
+      "a10_analysis": {
+        "gpu": "NVIDIA A10",
+        "fp32_tflops": 31.2,
+        "memory_bandwidth_gbs": 600,
+        "ridge_point_flops_per_byte": 52.0,
+        "layer_arithmetic_intensity": 76.00901013482648,
+        "is_compute_bound": true,
+        "bottleneck": "Compute-bound",
+        "theoretical_performance_tflops": 31.2,
+        "compute_efficiency_percent": 100.0
+      }
+    }
+  ],
+  "nvidia_a10_analysis": []
+}

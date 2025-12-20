@@ -1,0 +1,17 @@
+# Core dependencies
+torch>=2.0.0
+transformers>=4.30.0
+onnx>=1.14.0
+onnxruntime>=1.15.0
+numpy>=1.24.0
+
+# Analysis
+thop>=0.1.1
+
+# Triton client
+tritonclient[all]>=2.34.0
+
+# Utilities
+Pillow>=9.0.0
+tokenizers>=0.13.0
+
