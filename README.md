@@ -51,7 +51,6 @@ class RuBertTinyWrapper(nn.Module):
 | 4          | 2.71e-06     | 6.93e-07      | +             |
 | 8          | 2.71e-06     | 6.66e-07      | +             |
 | 16         | 3.46e-06     | 6.70e-07      | +             |
-|------------|--------------|---------------|---------------|
 
 ---
 
@@ -108,19 +107,19 @@ Total FLOPs = Linear1 + GELU + Linear2
 | **4**      | Multi-Head Attention | 7.82e8  |    5.22     |    **149.9**    |
 |            | Feed-Forward Network | 3.88e8  |    3.07     |    **126.4**    |
 |            | Transformer Block    | 1.19e9  |    8.39     |    **141.8**    |
-|-----------------------------------------------------------------------------|
+
 | **32**     | Multi-Head Attention | 6.26e9  |    41.8     |    **149.8**    |
 |            | Feed-Forward Network | 3.10e9  |    24.6     |    **126.4**    |
 |            | Transformer Block    | 9.50e9  |    67.2     |    **141.4**    |
-|-----------------------------------------------------------------------------|
+
 | **128**    | Multi-Head Attention | 2.50e10 |    167      |    **149.9**    |
 |            | Feed-Forward Network | 1.24e10 |    98.3     |    **126.4**    |
 |            | Transformer Block    | 3.80e10 |    269      |    **141.4**    |
-|-----------------------------------------------------------------------------|
+
 | **512**    | Multi-Head Attention | 1.00e11 |    669      |    **149.5**    |
 |            | Feed-Forward Network | 4.96e10 |    393      |    **126.4**    |
 |            | Transformer Block    | 1.52e11 |    1074     |    **141.5**    |
-|-----------------------------------------------------------------------------|
+
 
 ### NVIDIA A10
 |      Параметр    |  Значение   |
@@ -132,7 +131,7 @@ Total FLOPs = Linear1 + GELU + Linear2
 |       Память     | 24 GB GDDR6 |
 | Memory Bandwidth |   600 GB/s  |
 |        TDP       |    150W     |
-|------------------|-------------|
+
 
 Ridge Point = 31.2 TFLOPS / 600 GB/s = **52 FLOPS/byte**
 
@@ -147,7 +146,7 @@ Ridge Point = 31.2 TFLOPS / 600 GB/s = **52 FLOPS/byte**
 | Feed-Forward Network | ~126 | Compute-bound |
 | Projection (312->32) | ~15  | Memory-bound  |
 |       LayerNorm      | ~5   | Memory-bound  |
-|----------------------|------|---------------|
+
 
 Основные слои (Attention, FFN) - compute-bound, GPU будет эффективно загружен.
 
