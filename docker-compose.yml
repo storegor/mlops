@@ -1,0 +1,22 @@
+version: "3.8"
+
+services:
+  triton:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: triton-faiss:latest
+    container_name: triton-faiss
+    ports:
+      - "8000:8000"
+      - "8001:8001"
+      - "8002:8002"
+    volumes:
+      - ./model_repository:/models:ro
+    environment:
+      - CUDA_VISIBLE_DEVICES=
+    deploy:
+      resources:
+        limits:
+          memory: 8G
+    restart: unless-stopped

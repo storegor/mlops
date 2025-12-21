@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.so
+venv/
+.venv/
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Generated FAISS data
+model_repository/faiss_search/faiss_data/index.faiss
+model_repository/faiss_search/faiss_data/texts.json
+
+
